@@ -5,15 +5,12 @@
 
 <h2>Balises à utiliser</h2>
 <ul>
-<li></li>
-<li></li>
-<li></li>
-<li></li><li></li>
+<li>header</li>
+<li>nav</li>
+<li>section</li>
+<li>article</li>
+<li>main</li>
+<li>aside</li>
+<li>footer</li>
 </ul>
-* header
-* nav
-* section
-* article
-* main
-* aside
-* footer
+

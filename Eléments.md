@@ -1,14 +1,3 @@
-<h2>Balises à utiliser</h2>
-<ul>
-<li>header</li>
-<li>nav</li>
-<li>section</li>
-<li>article</li>
-<li>main</li>
-<li>aside</li>
-<li>footer</li>
-</ul>
-
 <h2>Avant de vous lancer</h2>
 <p>
 Quelques questions à se poser:<br>

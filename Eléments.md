@@ -17,5 +17,6 @@ Quelques questions à se poser:<br>
 <li>Dans quel ordre je les mets, ces balises ?</li>
 <li>A quoi ça va servir ? Avant, je faisais ça avec des div et ça marchait très bien !</li>
 <li>Et du coup, on ne met plus de CSS ?</li>
+<li>Je devrais peut-être faire une maquette avant ?..</li>
 </ul>
 </p>

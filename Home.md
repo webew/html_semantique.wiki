@@ -13,4 +13,4 @@
 <li>aside</li>
 <li>footer</li>
 </ul>
-<a href=''>Avant de vous lancer</a>
+<a href='https://github.com/webew/html_semantique/wiki/El%C3%A9ments'>Avant de vous lancer</a>

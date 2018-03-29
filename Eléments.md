@@ -16,5 +16,6 @@ Quelques questions à se poser:<br>
 <li>C'est quoi la sémantique ?</li>
 <li>Dans quel ordre je les mets, ces balises ?</li>
 <li>A quoi ça va servir ? Avant, je faisais ça avec des div et ça marchait très bien !</li>
+<li>Et du coup, on ne met plus de CSS ?</li>
 </ul>
 </p>
